@@ -1,0 +1,47 @@
+body{
+    background: #010;
+}
+.container
+{
+    height: 700px;
+    width:  650px;
+    border: 2px solid black;
+    display: flex;
+    margin-top: 80px;
+    border-radius: 50px;
+    box-shadow: 5px 5px 20px gold;
+    
+}
+img{
+    height: 700px;
+    width: 450px;
+    opacity: 0.55555;
+    border-radius: 50px 0 0 50px;
+}
+.regform
+{
+    height: 700px;
+    width: 450px;
+    padding-left: 20px;
+    background-color: rgb(153, 210, 30);
+    border-radius: 0 50px 50px 0;
+
+}
+h2
+{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#Email,#fullname,#Username,#password,#repassword,#si,#su
+{
+    background-color: greenyellow;
+    color: rgb(181, 211, 31);
+    margin-top: 16px;
+}
+input
+{
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+;
+}
